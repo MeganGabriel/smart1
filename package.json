@@ -1,0 +1,22 @@
+{
+  "name": "smart1-qcoder_vscode",
+  "version": "0.0.0",
+  "private": true,
+  "description": "VS Code extension",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "scripts": {
+    "compile": "tsc -p .",
+    "watch": "tsc -p . -w",
+    "clean": "rimraf out",
+    "package": "vsce package"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.30",
+    "@types/vscode": "^1.85.0",
+    "rimraf": "^6.0.1",
+    "typescript": "^5.6.3",
+    "@vscode/vsce": "^3.0.0"
+  }
+}
